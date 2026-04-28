@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RNK Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>🛒 RNK Store</h1>
+  <p>Daily Needs Made Easy</p>
+  <p>📞 7484820713</p>
+</header>
+
+<input type="text" id="searchInput" placeholder="Search products...">
+
+<div class="filters">
+  <button onclick="filterProducts('all')">All</button>
+  <button onclick="filterProducts('snacks')">Snacks</button>
+  <button onclick="filterProducts('ration')">Ration</button>
+  <button onclick="filterProducts('daily')">Daily</button>
+</div>
+
+<div class="products" id="productList"></div>
+
+<!-- CART -->
+<div class="cart">
+  <h2>🛒 Your Cart</h2>
+  <ul id="cartItems"></ul>
+
+  <label>
+    <input type="checkbox" id="carryBag"> Carry Bag (+₹5)
+  </label>
+
+  <p>Total: ₹<span id="total">0</span></p>
+
+  <button onclick="orderWhatsApp()">Order on WhatsApp</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
